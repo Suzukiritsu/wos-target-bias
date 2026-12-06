@@ -1,0 +1,9 @@
+third_party/
+logs/
+*.log
+.venv/
+__pycache__/
+.DS_Store
+runs/
+scratch/
+results/train/exact_*.npz
